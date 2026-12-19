@@ -1,25 +1,27 @@
+# frozen_string_literal: true
+
 class RistrettoJavac < Formula
-  desc "A javac compatible CLI."
+  desc "A Java compiler (javac) library and CLI."
   homepage "https://theseus-rs.github.io/ristretto/ristretto_javac/"
-  version "0.35.0"
+  version "0.37.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/theseus-rs/ristretto/releases/download/v0.35.0/ristretto_javac-aarch64-apple-darwin.tar.xz"
-      sha256 "abfbbb44d4dd05a55ed51267d65ebb55db79f1bac016e0d74b5bf3f0353f15de"
+      url "https://github.com/theseus-rs/ristretto/releases/download/v0.37.0/ristretto_javac-aarch64-apple-darwin.tar.xz"
+      sha256 "2815916aaa3e890ea507222468337fdb82b3890a87192a1df0f87756fffe512c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/theseus-rs/ristretto/releases/download/v0.35.0/ristretto_javac-x86_64-apple-darwin.tar.xz"
-      sha256 "f5425c9471c784d37b357f4291920190fd3d5ccea910d131ec4dc4cbb0481b4c"
+      url "https://github.com/theseus-rs/ristretto/releases/download/v0.37.0/ristretto_javac-x86_64-apple-darwin.tar.xz"
+      sha256 "f1181a59d01271b2be9f0360a1bc0df4d96934df1319f4f735b03db129ad6317"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/theseus-rs/ristretto/releases/download/v0.35.0/ristretto_javac-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "d1382481fc89ee8be72f33392963d1d85931bf6cf17959afaff49b28f495a74a"
+      url "https://github.com/theseus-rs/ristretto/releases/download/v0.37.0/ristretto_javac-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "acb27ac1526ad6169c7cd66d6d9ef15b6d1f50a1c17a3cc7e232f5d9df35b0b3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/theseus-rs/ristretto/releases/download/v0.35.0/ristretto_javac-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "29edac3b5676549fd65fc435776460ae51c406f1886577deebb7b338e54316ba"
+      url "https://github.com/theseus-rs/ristretto/releases/download/v0.37.0/ristretto_javac-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "6daea0881062547571124c2161e450d6ebed581f7089f04b654f582fcffcca9b"
     end
   end
   license any_of: ["Apache-2.0", "MIT"]
