@@ -1,25 +1,27 @@
+# frozen_string_literal: true
+
 class RistrettoJava < Formula
   desc "A Java Virtual Machine (JVM) CLI."
   homepage "https://theseus-rs.github.io/ristretto/ristretto_java/"
-  version "0.35.0"
+  version "0.37.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/theseus-rs/ristretto/releases/download/v0.35.0/ristretto_java-aarch64-apple-darwin.tar.xz"
-      sha256 "f8648e1343b79997acb93de38721c95a593518b9104e7547c0401e32e6f2649e"
+      url "https://github.com/theseus-rs/ristretto/releases/download/v0.37.0/ristretto_java-aarch64-apple-darwin.tar.xz"
+      sha256 "c674562989a557e58f461a516ce85c4f4b61a1c28312fcb8f583e6b774f971e1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/theseus-rs/ristretto/releases/download/v0.35.0/ristretto_java-x86_64-apple-darwin.tar.xz"
-      sha256 "6174f9cd7227351050f1ee9feba704e7f5eec4dc8b42403bc302750a8f9c9cd6"
+      url "https://github.com/theseus-rs/ristretto/releases/download/v0.37.0/ristretto_java-x86_64-apple-darwin.tar.xz"
+      sha256 "381fc528f8038c330c9471ab6efde64c87218b7b950f4b06a8aedccec1178524"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/theseus-rs/ristretto/releases/download/v0.35.0/ristretto_java-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "f014f1e5ff4b59f58a5e8301e74ab69b66474710141163fb50ed65caad88542f"
+      url "https://github.com/theseus-rs/ristretto/releases/download/v0.37.0/ristretto_java-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "f41ed958e904c38b8c524d53e5ca6e67379f30b52ed59e3eb2fabc109128c6bd"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/theseus-rs/ristretto/releases/download/v0.35.0/ristretto_java-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "c73edb03b892ebb1faddfe10ce45a64c085aface632fdf395fab31c5c0c02ee0"
+      url "https://github.com/theseus-rs/ristretto/releases/download/v0.37.0/ristretto_java-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "559dcfa1198152b3389f71a46054c71739006d6cafe1dc61237d93ca7625ebcd"
     end
   end
   license any_of: ["Apache-2.0", "MIT"]
